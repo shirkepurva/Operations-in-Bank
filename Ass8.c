@@ -52,6 +52,9 @@ int main()
    }
 }
 while(option>=1&&option<=4 || c=='y');
+printf("\n\nPress Enter to exit...");
+getchar();
+getchar();
 return 0;
 }
 void input()
@@ -88,16 +91,15 @@ void search()
        {
            if(srch==b[i].accNo)
            {
-               display();
-               a++;
+               a=1;
                break;
            }
        }
-       if(a==0)
-       {
-           printf("\nInvalid account number.");
-       }
    }
+    if(a==1)
+    {
+        display();
+    }
    else
    {
        printf("\nInvalid account number");
