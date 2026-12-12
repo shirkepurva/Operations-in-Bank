@@ -78,7 +78,7 @@ void display_all()                                          //DISPLAY ALL BANK H
 void display()
 {
    printf("\n\nAccount number\t\t\tAccount holder Name\t\t\tBalance Amount");
-   printf("\n%d\t\t\t\t%s\t\t\t\t%.2f",b[i].accNo,b[i].name,b[i].bal);
+   printf("\n%d\t\t\t\t%s\t\t\t\t\t%.2f",b[i].accNo,b[i].name,b[i].bal);
 }
 void search()
 {
